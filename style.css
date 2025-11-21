@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Libertinus+Serif+Display&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=SUSE+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Libertinus Serif Display", system-ui;
+    letter-spacing: -0.2px;
+}
+
+.main-container {
+    width: 90%;
+    height: 140%;
+    margin: 10px 20px 30px 40px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: #000000;
+}
+
+.header-container {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: start;
+    column-gap: 2rem;
+    gap: 52rem;
+    padding-left: 3rem;
+    padding-top: 2rem;
+    border-width: 2px;
+    border-style: solid;
+    border-color: #000000;
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: normal;
+    font-weight: 600;
+}
+
+.personal-information {
+    width: 100%;
+    height: auto;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-content: start;
+    gap: 23rem;
+    padding-left: 5rem;
+}
+
+.information-container {
+    width: 100%;
+    height: auto;
+    padding-bottom: 0.5rem;
+    padding-top: 0.5rem;
+
+}
+
+.your-information-container {
+    font-size: medium;
+    font-weight: 200;
+    font-style: initial;
+    padding-bottom: 1rem;
+}
+
+.info-container {
+    width: 100%;
+    height: auto;
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 600;
+    font-style: initial;
+    padding-bottom: 1rem;
+}
+
+
+.description-container {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: start;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-family: sans-serif;
+    color: #333;
+    padding-left: 4rem;
+    padding-right: 4rem;
+    padding-bottom: 2rem;
+}
+
+.description-container h2,
+.description-container p {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.description-container h2 {
+    background-color: #f2f2f2;
+    color: #666;
+    font-weight: bold;
+}
+
+.top-header-container h2 {
+    background-color: #f9f9f9;
+}
+
+.paragraph-container p {
+    background-color: #f1f1f1;
+    padding-top: 1.3rem;
+}
+
+
+.amount-description-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-content: start;
+    gap: 23rem;
+    padding-left: 4rem;
+}
+
+.total-amount-container {
+    gap: 25rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-items: end;
+    padding-right: 1rem;
+}
+
+.sign-container {
+    gap: 25rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-items: end;
+    padding-right: 5rem;
+    padding-top: 1rem;
+    padding-bottom: 2rem;
+}
